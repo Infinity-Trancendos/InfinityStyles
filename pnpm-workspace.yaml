@@ -9,3 +9,6 @@ allowBuilds:
 # silently ignored and then fails --frozen-lockfile as a config mismatch.
 overrides:
   postcss: ^8.5.25
+  browserslist: ^4.28.7
+  es-toolkit: ^1.53.1
+  source-map-js: ^1.2.2
